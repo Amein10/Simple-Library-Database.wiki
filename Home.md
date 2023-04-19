@@ -6,3 +6,4 @@ https://dba.stackexchange.com/questions/62165/i-cant-connect-to-my-servers-sql-d
 Dette link fortæller hvor
 
 skal du bruge disse ting
+![19-04-2023 Billede 1](https://user-images.githubusercontent.com/18572996/233053179-f875954e-0fd7-4f64-96b0-081feabe1a93.JPG)
