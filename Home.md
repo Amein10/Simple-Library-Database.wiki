@@ -1,0 +1,8 @@
+# Vejledning
+Goddag Amein fra fremtiden! Dette er Amein fra fortiden som har skrevet denne vejledning i tilfælde du skulle glemme hvad du har lavet den 19-04-2023 i forbindelse med opgaven der lød på: "I tillæg til næste opgave skal I alle have sat adgangen til jeres MS SQL server op med de rigtige porte og firewall indstillinger, så i kan tilgå SQL serveren fra jeres egen eller anden vilkårlig PC, via SQL Server Management Studio".
+
+For at du skal kunne fikse det problem du stod med kan du bruge disse links:
+https://dba.stackexchange.com/questions/62165/i-cant-connect-to-my-servers-sql-database-via-an-ip-address
+Dette link fortæller hvor
+
+skal du bruge disse ting
